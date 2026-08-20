@@ -1,0 +1,14 @@
+{
+  "workbench.editor.alwaysShowEditorActions": true,
+  "workbench.editor.autoLockGroups": {
+    "workbench.editor.chatSession": true,
+    "workbench.editor.chatDebug": true,
+    "workbench.editor.browser": true,
+    "workbench.editors.gettingStartedInput": true,
+    "vscode.markdown.editor": true,
+    "imagePreview.previewEditor": true,
+    "vscode.videoPreview": true,
+    "vscode.audioPreview": true,
+    "java.formatterSettingsEditor": true
+  }
+}

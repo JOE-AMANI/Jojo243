@@ -1,0 +1,116 @@
+*{
+  box-sizing: border-box;
+  /* margin: 0; */
+}
+
+body{
+  background-color: #04062f;
+  font-family: Poppins, sans-serif;
+  margin: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px; 
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+
+header h1{
+  margin: 10px;
+  color: #fff;
+  font-weight: 700;
+}
+
+header h1 span{
+  color: #2196F3
+}
+
+nav ul{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+
+nav ul li a{
+  text-decoration: none;
+  padding: 10px;
+  color: #fff;
+  transition: all  0.3s ease
+}
+
+nav ul li a:hover{
+  color: #2196F3;
+  transform: translateY(-3px);
+}
+
+nav ul li{
+  list-style: none;
+}
+
+header .icon{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+
+
+
+header .icon .icons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  padding: 10px;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  transition: all  0.3s ease;
+}
+
+header .icon .icons:hover{
+  background-color: #2196F3;
+  transform: translateY(-3px);
+}
+
+main .home-section{
+
+}
+
+.home-section .author-home{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  width: 100vw;
+}
+
+.home-section .author-home .name-author{
+  width: 50vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+} 
+
+.home-section .author-home .name-author h2{
+  font-family: Poppins, sans-serif;
+  color: #fff;
+  font-size: 3rem;
+  margin: 0;
+}
+
+.home-section .author-home .name-author h2 span{
+  color: #2196F3;
+}
+
+.home-section .author-home .picture-author{
+  width: 50vw;
+}
+
+.home-section .author-home .picture-author img{
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+}
